@@ -7,7 +7,7 @@ __Note:__ Please ensure you have read and followed the [Setup and Requirements](
 |------|---------------|------------------|----------|
 | 08:30 - 10:15 | Version Control - Git | | Carlos |
 | 10:15 - 10:30 | Break | | |
-| 10:30 - 12:00 | Coding Standards & Documentation | | Jules |
+| 10:30 - 12:00 | Coding Standards & Documentation | | Bruce |
 | 12:00 - 13:00 | Lunch Break | | |
 | 13:00 - 14:00 | Packaging and Deployment | | Jules |
 | 14:00 - 15:00 | List Comprehension | | Jules |
@@ -19,7 +19,7 @@ __Note:__ Please ensure you have read and followed the [Setup and Requirements](
 |------|---------------|------------------|----------|
 | 08:30 - 10:15 | Object-Oriented Programming | | Carlos |
 | 10:15 - 10:30 | Break | | |
-| 10:30 - 12:00 | Manipulating Files (csv, Fits, etc.) | | Brent |
+| 10:30 - 12:00 | Manipulating Files (csv, Fits, etc.) | | Jules |
 | 12:00 - 13:00 | Lunch Break | | |
 | 13:00 - 14:45 | Advanced Visualizations | | Brent |
 | 14:45 - 15:00 | Break | | |
